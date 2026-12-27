@@ -45,7 +45,7 @@ jobs:
           copilot plugin marketplace add "$GITHUB_WORKSPACE"
           copilot plugin marketplace browse hitechcloud
           copilot plugin install hitechcloud@hitechcloud | tee install.log
-          grep -q "Installed 9 skills" install.log
+          grep -q "Installed $(ls -d plugins/hitechcloud/skills/*/ | wc -l | tr -d " ") skills" install.log
           copilot plugin list --json > plugins.json
           python3 -c "import json,sys; p=[x for x in json.load(open('plugins.json')) if x['name']=='hitechcloud']; sys.exit(0 if p and p[0]['enabled'] and p[0]['version']==open('VERSION').read().strip() else 1)"
           copilot mcp get hitechcloud | tee mcp.log
