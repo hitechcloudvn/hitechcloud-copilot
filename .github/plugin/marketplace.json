@@ -1,0 +1,24 @@
+{
+  "name": "hitechcloud",
+  "owner": {
+    "name": "HiTechCloud Developers",
+    "email": "developers@hitechcloud.vn"
+  },
+  "metadata": {
+    "description": "Official HiTechCloud plugins for GitHub Copilot CLI.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "hitechcloud",
+      "source": "./plugins/hitechcloud",
+      "description": "Connect Copilot CLI to your HiTechCloud account through the customer MCP server (OAuth) and get a read-only account reviewer plus Agent Skills for services, DNS, domains, invoices, support tickets, the User API, CLI and SDKs.",
+      "version": "0.1.0",
+      "homepage": "https://developers.hitechcloud.vn/ket-noi-mcp",
+      "repository": "https://github.com/hitechcloudvn/hitechcloud-copilot",
+      "license": "MIT",
+      "category": "cloud",
+      "keywords": ["hitechcloud", "mcp", "cloud", "vietnam"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hitechcloud",
+  "version": "0.1.0",
+  "description": "HiTechCloud for GitHub Copilot CLI: customer MCP server (OAuth), a read-only account reviewer agent and Agent Skills for services, DNS, domains, billing, support tickets, the User API, AI Hub, CLI and SDKs.",
+  "author": {
+    "name": "HiTechCloud Developers",
+    "url": "https://developers.hitechcloud.vn"
+  },
+  "homepage": "https://developers.hitechcloud.vn/ket-noi-mcp",
+  "repository": "https://github.com/hitechcloudvn/hitechcloud-copilot",
+  "license": "MIT",
+  "keywords": ["hitechcloud", "mcp", "cloud", "dns", "domains", "billing", "vps", "vietnam"]
+}

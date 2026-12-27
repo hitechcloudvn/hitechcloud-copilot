@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "hitechcloud": {
+      "url": "https://mcp.hitechcloud.vn/mcp",
+      "requestInit": {
+        "headers": {
+          "Authorization": "Bearer hbuat_..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "hitechcloud": {
+      "type": "http",
+      "url": "https://mcp.hitechcloud.vn/mcp"
+    }
+  }
+}

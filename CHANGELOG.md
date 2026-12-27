@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-27
+
+### Added
+
+1. Copilot CLI plugin `hitechcloud` (Agent Plugins 1.0): customer MCP server
+   `https://mcp.hitechcloud.vn/mcp` (OAuth), nine HiTechCloud Agent Skills from hitechcloud-skills v0.1.1,
+   read-only agent `hitechcloud-account-reviewer`.
+2. Marketplace `hitechcloud` in `.github/plugin/marketplace.json`.
+3. Copilot cloud agent MCP configuration with a read-only tool allowlist, repository instructions
+   template, and `mcp.json` examples for JetBrains, Visual Studio, Xcode and Eclipse.
+4. CI: Agent Plugins schema validation, install test with GitHub Copilot CLI, skills sync check,
+   gitleaks and public-content scan. Release workflow.
+
+[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-copilot/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/hitechcloudvn/hitechcloud-copilot/releases/tag/v0.1.0
