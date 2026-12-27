@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "hitechcloud": {
+      "type": "http",
+      "url": "https://mcp.hitechcloud.vn/mcp",
+      "headers": {
+        "Authorization": "Bearer $COPILOT_MCP_HITECHCLOUD_TOKEN"
+      },
+      "tools": [
+        "whoami",
+        "my_get_service",
+        "my_get_invoice",
+        "my_get_tickets_by_number",
+        "registrar_check",
+        "registrar_domains_list",
+        "registrar_domain_get",
+        "registrar_nameservers_get",
+        "registrar_dns_get",
+        "managed_dns_overview",
+        "managed_dns_zone_get"
+      ]
+    }
+  }
+}
