@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-27
+
+### Changed
+
+1. Public-content scan forbids every IPv4 literal (except loopback and documentation ranges) and
+   internal or staff-only host names, instead of listing address prefixes.
+
 ## [0.1.0] - 2026-12-27
 
 ### Added
@@ -19,5 +26,6 @@ All notable changes to this project are documented here. The format follows
 4. CI: Agent Plugins schema validation, install test with GitHub Copilot CLI, skills sync check,
    gitleaks and public-content scan. Release workflow.
 
-[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-copilot/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-copilot/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/hitechcloudvn/hitechcloud-copilot/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/hitechcloudvn/hitechcloud-copilot/releases/tag/v0.1.0
