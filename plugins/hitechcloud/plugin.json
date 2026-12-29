@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hitechcloud",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "HiTechCloud for GitHub Copilot CLI: customer MCP server (OAuth), a read-only account reviewer agent and Agent Skills for services, DNS, domains, billing, support tickets, the User API, AI Hub, CLI and SDKs.",
   "author": {
     "name": "HiTechCloud Developers",
