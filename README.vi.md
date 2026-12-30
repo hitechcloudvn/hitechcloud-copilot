@@ -1,12 +1,20 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud cho GitHub Copilot: Một repo cho Copilot CLI, cloud agent và các IDE dùng mcp.json"></p>
 
 # HiTechCloud cho GitHub Copilot
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-copilot/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[English](README.md) · **Tiếng Việt**
 
-Kết nối GitHub Copilot với tài khoản [HiTechCloud](https://hitechcloud.vn) qua MCP khách hàng
-`https://mcp.hitechcloud.vn/mcp` (Streamable HTTP, OAuth 2.1 + PKCE). Repo gồm:
+Kết nối GitHub Copilot với tài khoản [HiTechCloud](https://hitechcloud.vn) qua MCP khách hàng `https://mcp.hitechcloud.vn/mcp`. Repo có plugin cho Copilot CLI, cấu hình chỉ đọc cho cloud agent và code review trên GitHub.com, cùng tệp `mcp.json` cho Visual Studio, JetBrains, Xcode và Eclipse. VS Code dùng tiện ích riêng [hitechcloud-vscode](https://github.com/hitechcloudvn/hitechcloud-vscode).
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-copilot-vi.pptx), [PDF](docs/presentation/hitechcloud-copilot-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Từng nơi nhận được gì: Plugin Copilot CLI; Cấu hình cloud agent; Mẫu cho IDE; Mẫu chỉ dẫn"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Thêm marketplace → Cài đặt → Đăng nhập → Đặt câu hỏi"></p>
+
+## Trong repo có gì
 
 | Phần | Vị trí | Dùng cho |
 |---|---|---|
@@ -21,7 +29,7 @@ Với **VS Code** dùng tiện ích riêng [hitechcloud-vscode](https://github.c
 ## Plugin Copilot CLI
 
 Plugin theo bố cục [Agent Plugins](https://agent-plugins.org) 1.0 mà Copilot CLI dùng: `plugin.json`,
-`mcp.json` (MCP HiTechCloud, OAuth, không chứa bí mật), 9 skill chính thức từ
+`mcp.json` (MCP HiTechCloud, OAuth, không chứa bí mật), 52 skill chính thức từ
 [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) và agent chỉ đọc
 `hitechcloud-account-reviewer`.
 
@@ -84,6 +92,9 @@ Copilot Chat trong các IDE này đọc `mcp.json` có khoá gốc `servers` (m�
 
 ## Phát triển
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-copilot/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 python -m pip install jsonschema ruff
 python -I scripts/check_repo.py          # schema Agent Plugins + ví dụ
@@ -96,4 +107,10 @@ Skill được chép nguyên từ hitechcloud-skills (`skills.lock`); sửa ở 
 
 Tài liệu: https://developers.hitechcloud.vn/ket-noi-mcp · https://developers.hitechcloud.vn/mcp-khach-hang
 
-Giấy phép: [MIT](LICENSE)
+## Giấy phép
+
+MIT, xem [LICENSE](LICENSE).
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)

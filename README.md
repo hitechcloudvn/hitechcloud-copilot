@@ -1,12 +1,20 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud for GitHub Copilot: One repository for Copilot CLI, the cloud agent and the IDEs that use mcp.json"></p>
 
 # HiTechCloud for GitHub Copilot
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-copilot/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**English** · [Tiếng Việt](README.vi.md)
 
-Connect GitHub Copilot to your [HiTechCloud](https://hitechcloud.vn) account through the customer MCP
-server `https://mcp.hitechcloud.vn/mcp` (Streamable HTTP, OAuth 2.1 with PKCE). This repository has:
+Connect GitHub Copilot to your [HiTechCloud](https://hitechcloud.vn) account through the customer MCP server `https://mcp.hitechcloud.vn/mcp`. The repository holds a Copilot CLI plugin, a read-only configuration for the cloud agent and code review on GitHub.com, and `mcp.json` files for Visual Studio, JetBrains, Xcode and Eclipse. VS Code has its own extension, [hitechcloud-vscode](https://github.com/hitechcloudvn/hitechcloud-vscode).
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-copilot-en.pptx), [PDF](docs/presentation/hitechcloud-copilot-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What each surface gets: Copilot CLI plugin; Cloud agent config; IDE examples; Instructions template"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Add the marketplace → Install → Sign in → Ask"></p>
+
+## What is in the repository
 
 | Part | Where | For |
 |---|---|---|
@@ -21,7 +29,7 @@ which also registers the MCP server for Copilot Chat.
 ## Copilot CLI plugin
 
 The plugin follows the [Agent Plugins](https://agent-plugins.org) 1.0 layout used by Copilot CLI:
-`plugin.json`, `mcp.json` (the HiTechCloud MCP server, OAuth, no secrets), the nine official
+`plugin.json`, `mcp.json` (the HiTechCloud MCP server, OAuth, no secrets), the 52 official
 [HiTechCloud Agent Skills](https://github.com/hitechcloudvn/hitechcloud-skills) and a read-only agent
 `hitechcloud-account-reviewer`.
 
@@ -86,6 +94,9 @@ tools icon):
 
 ## Development
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-copilot/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 python -m pip install jsonschema ruff
 python -I scripts/check_repo.py          # Agent Plugins schemas + examples
@@ -98,4 +109,10 @@ Skills are copied unchanged from hitechcloud-skills (`skills.lock`); change them
 
 Docs: https://developers.hitechcloud.vn/ket-noi-mcp · https://developers.hitechcloud.vn/mcp-khach-hang
 
-License: [MIT](LICENSE)
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
